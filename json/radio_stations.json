@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "RAC 1",
+    "src": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Logotip_de_RAC_1.svg"
+  },
+  {
+    "id": 2,  
+    "name": "Catalunya Ràdio",
+    "src": "https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/60/Catalunya_R%C3%A0dio_2023_Logo.svg"
+  },
+  {
+    "id": 3,
+    "name": "LOS40 Catalunya",
+    "src": " https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ASO_BENIDORMAAC.aac",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/LOS40_logo.svg"
+  }
+]

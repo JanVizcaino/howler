@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titulo": "Es Épico",
+    "artista": "Canserbero",
+    "src": "../assets/mp3/can_esEpico.mp3",
+    "album": "Muerte",
+    "duracion": "6:20",
+    "color": "8B5CF6",
+    "cover": "../assets/img/can_esEpico.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "De la Vida como una Película y su Tragedia, Comedia y Ficción",
+    "artista": "Canserbero",
+    "src": "../assets/mp3/can_deLaVidaComo.mp3",
+    "album": "Muerte",
+    "duracion": "8:02",
+    "color": "F59E0B",
+    "cover": "../assets/img/can_deLaVidaComo.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Pensando en Ti",
+    "artista": "Canserbero",
+    "src": "../assets/mp3/can_pensandoEnTi.mp3",
+    "album": "Vida",
+    "duracion": "5:03",
+    "color": "10B981",
+    "cover": "../assets/img/can_pensandoEnTi.png"
+  }
+]
