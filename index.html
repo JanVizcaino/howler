@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jan's Spotify</title>
+  <script src="js/equalizer.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="min-h-screen bg-slate-800 text-gray-900 font-sans">
+  <main class="max-w-6xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <!-- LEFT COLUMN -->
+    <div class="flex flex-col gap-6">
+      <!-- SONG + CONTROLS -->
+      <section class="left bg-gradient-to-br from-red-500 via-red-600 to-rose-700 rounded-lg overflow-hidden shadow-lg">
+        <div class="song-upper p-6 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+
+
+        <div class="song flex items-center justify-center w-48 h-48 rounded-lg shadow-md border border-white/20 relative overflow-hidden">
+            <img id="song-image" src="" alt="" class="w-full h-full object-cover hidden rounded-lg">
+            <span id="song-placeholder" class="absolute text-white text-center px-2">
+                ¡Reproduce una canción o radio para empezar! 😹🫵
+            </span>
+        </div>
+
+
+        </div>
+
+        <div class="song-bottom p-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <div class="artist-info text-white text-center sm:text-left">
+            <p id="artist-name" class="text-sm font-medium"></p>
+            <p id="song-name" class="text-xs opacity-90"></p>
+          </div>
+
+          <div class="controls w-full sm:w-auto">
+            <div class="controls-buttons flex items-center justify-center sm:justify-end gap-4 mb-3">
+              <div id="prev-song" class="cursor-pointer p-2 rounded-md bg-white/20 hover:bg-white/30 text-white transition">
+                <i class="fa-solid fa-backward-step"></i>
+              </div>
+              <div id="pause" class="cursor-pointer p-2 rounded-md bg-white/20 hover:bg-white/30 text-white transition">
+                <i class="fa-solid fa-play"></i>
+              </div>
+              <div id="next-song" class="cursor-pointer p-2 rounded-md bg-white/20 hover:bg-white/30 text-white transition">
+                <i class="fa-solid fa-forward-step"></i>
+              </div>
+            </div>
+
+                <div class="volume-control flex items-center gap-2 mb-3">
+                    <span class="text-gray-300"><i class="fa-solid fa-volume-high"></i></span>
+                    <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.5" class="w-32">
+                </div>
+
+            <div class="song-progress flex items-center gap-2" id="song-controller-bar">
+                <span id="current-time" class="text-gray-300">0:00</span>
+                <input type="range" id="progress-bar" min="0" max="100" value="0" class="w-full">
+                <span id="total-time" class="text-gray-300">0:00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RADIOS -->
+      <section class="bg-gradient-to-br from-yellow-500 to-amber-300 rounded-lg p-6 shadow-lg">
+        <h1 class="text-white text-lg font-semibold mb-4">Your Radios</h1>
+        <div id="radio-list" class="w-full"></div>
+      </section>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="flex flex-col gap-6">
+      <!-- PLAYLIST -->
+      <section class="right bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg overflow-hidden shadow-lg p-6">
+        <div class="content-selector space-y-4 text-white">
+          <h1 class="text-lg font-semibold">Your Playlist</h1>
+          <div id="song-list" class="w-full"></div>
+        </div>
+      </section>
+
+      <!-- EQUALIZER -->
+      <section class="bg-gradient-to-br from-indigo-500 to-indigo-700 rounded-lg shadow-lg p-6">
+        <canvas id="equalizer" width="600" height="200" class="w-full h-48 rounded-md bg-white/10 border border-white/20"></canvas>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>
